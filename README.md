@@ -1,3 +1,5 @@
+# rag_toy_project
+
 RAG 
 Understand it and Build with it
 Foundations -> Fundamentals -> Hands-on Engineering -> Advanced -> Evaluation -> Production -> Architect
@@ -94,12 +96,3 @@ those chunks as embedded vectors
 - sweet spot in production is 256 to 512 tokens per chunk, with ~10-15% overlap between chunks.
 
 # Fixed Size Chunking
-
-
-
-
-
-
-
-
-
